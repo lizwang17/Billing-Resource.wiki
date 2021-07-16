@@ -1,6 +1,5 @@
 # Team X Schedule
 
-[Sprint Sample](https://www.notion.so/38169269379841a485d67130ef6ed23b)
 
 ## 1. Pre-meeting （1hr)
 
