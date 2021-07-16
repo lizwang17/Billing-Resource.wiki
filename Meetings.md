@@ -5,8 +5,9 @@
 
 - 參與會議者：Team Lead / RD / PM / PJM / Designer / QA
 - 會議內容：
-    - PM 提出預計要放進開發團隊backlog 的新需求
+    - PM 提出預計要放進開發團隊 backlog 的新需求
     - RD/QA 提出反饋或需要釐清確認的項目
+    - 討論優先級順序
 - 產出： Refined user stories added to the team backlog
 
 ### 1-1. UI Review
@@ -18,14 +19,14 @@
 ### 1-2. Design Review
 
 - 參與會議者：Team Lead / RD / QA / PJM
-- 會議內容：根據需求的資訊，進行開發端的規劃和設計，確認實作的方法；如果有需要跨team RD的協助也要邀請他們到這個會議裡來討論。
+- 會議內容：根據需求的資訊，進行開發端的規劃和設計，確認實作的方法；如果有需要跨team RD 的協助也要邀請他們到這個會議裡來討論。
 
 ## 2. Requirement meeting (1hr)
 
 - 參與會議者：Team Lead / RD / PM / PJM / Designer / QA
 - 會議內容：
     - 需求內容是否有改變、需求資訊Spec是否已足夠清楚（問題都有被釐清）
-    - 需求的重要性排序
+    - 需求的重要性排序(最後確認)
     - 確認 UI 最後完整提供的時間
     - 提出要放進即將到來的Sprint **候選**項目( Feature / Tech task / Bug...) ，這個候選項目必須是資訊清楚且可以拆分Task 和估點的
 
