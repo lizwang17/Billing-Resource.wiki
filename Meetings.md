@@ -2,8 +2,6 @@
 
 [Sprint Sample](https://www.notion.so/38169269379841a485d67130ef6ed23b)
 
-[Developing 1](https://www.notion.so/Developing-1-d5893b8d2d2f43ef9403de159caf96d8)
-
 ## 1. Pre-meeting （1hr)
 
 - 參與會議者：Team Lead / RD / PM / PJM / Designer / QA
