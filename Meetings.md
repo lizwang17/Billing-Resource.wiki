@@ -1,6 +1,4 @@
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eaa4b02e-9fa0-474e-ad85-1f45e0621110/_2021-07-07_4.02.23.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eaa4b02e-9fa0-474e-ad85-1f45e0621110/_2021-07-07_4.02.23.png)
-
-Team X Schedule
+# Team X Schedule
 
 [Sprint Sample](https://www.notion.so/38169269379841a485d67130ef6ed23b)
 
